@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "clipshape"
-version = "0.1.0"
+version = "0.1.1"
 description = "Read-only Windows clipboard format diagnostics"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -31,4 +31,3 @@ clipshape = "clipshape.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-
